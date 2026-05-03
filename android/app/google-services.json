@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "14323310313",
+    "project_id": "bdjugueteria-92ea6",
+    "storage_bucket": "bdjugueteria-92ea6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14323310313:android:5573d5b67d3071b4a75a78",
+        "android_client_info": {
+          "package_name": "com.example.crudjugueteria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEqo0H_q9h3aV-fEPoguG7ojDNB2Gy-3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

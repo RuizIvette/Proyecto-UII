@@ -11,7 +11,7 @@ void main() async {
   );
   String? repoUrl = stdin.readLineSync();
   if (repoUrl == null || repoUrl.trim().isEmpty) {
-    print('Error: El link del repositorio no puede estar vacío.');
+    print('Error: El link del repositorio no dartpuede estar vacío.');
     return;
   }
   repoUrl = repoUrl.trim();
